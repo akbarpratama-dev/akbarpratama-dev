@@ -1,6 +1,8 @@
-<p><img src="assets/arcade.svg" width="100%" alt="A pixel arcade cabinet. A potato runs and jumps through a level. The sign says: Hi, I'm Akbar. I find out how things work, then build my own."></p>
-
-I'm an Informatics student who designs and builds web apps, and sometimes games. The level above is my real GitHub year: each stack of blocks is a week I was active, and it's rebuilt every day. Pick something I made below.
+<p>
+<picture><source media="(max-width: 600px)" srcset="assets/hero-phone.svg"><img src="assets/hero.svg" width="100%" alt="Akbar Pratama. I find out how things work, then build my own."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/scan-phone.svg"><img src="assets/scan.svg" width="100%" alt="A portrait of Akbar drawn in text characters, next to a short profile: Informatics student, builds web apps, AI tools and games."></picture>
+<img src="assets/projects.svg" width="100%" alt="Projects">
+</p>
 
 <p align="center">
   <img src="assets/my-bob.svg" width="410" alt="My Bob: a potato that lives on your Mac desktop">
@@ -9,6 +11,9 @@ I'm an Informatics student who designs and builds web apps, and sometimes games.
   <a href="https://parkir-bang.vercel.app"><img src="assets/parkir-bang.svg" width="410" alt="Parkir, Bang!: learn CSS Flexbox by parking motorbikes"></a>
 </p>
 
-I mostly work with TypeScript, React, Next.js and Three.js.
+<p>
+<picture><source media="(max-width: 600px)" srcset="assets/languages-phone.svg"><img src="assets/languages.svg" width="100%" alt="The languages I use most in my public repositories"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/activity-phone.svg"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions over the past year"></picture>
+</p>
 
 **[See all my work](https://myporto-akbarpratamadev.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/muhammad-akbar-pratama-hantoro-455344337/) · [Email](mailto:m.akbar.pratama.h@gmail.com)

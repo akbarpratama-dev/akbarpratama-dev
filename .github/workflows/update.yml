@@ -1,4 +1,4 @@
-name: Rebuild the level
+name: Refresh the profile
 on:
   schedule:
     - cron: '17 20 * * *'
@@ -16,9 +16,9 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Save if anything changed
         run: |
-          git add assets scripts/contributions.json
+          git add assets scripts/data.json
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Rebuild the level'
+          git commit -m 'Refresh the profile'
           git push
